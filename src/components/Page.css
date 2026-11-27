@@ -1,0 +1,13 @@
+/* Vertical rhythm of the Dashboard page (values from the Figma frame) */
+.page-main {
+  padding-top: 48px;      /* header bottom (89) -> title (137) */
+  padding-bottom: 194px;  /* last card bottom (1637) -> footer line (1831) */
+}
+
+.page-title {
+  margin-bottom: 10px;    /* title bottom (177) -> hero (187) */
+}
+
+.page-main section + section {
+  margin-top: 56px;
+}

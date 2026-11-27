@@ -1,0 +1,27 @@
+.backlog-button {
+  flex: none;
+  width: min(180px, 100%);
+  height: 44px;
+  line-height: 44px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-s);
+  color: var(--color-text);
+  text-align: center;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.backlog-button:hover:not(.backlog-button--added) {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.backlog-button--added {
+  border-color: var(--color-primary);
+}
+
+@media (max-width: 1024px) {
+  .backlog-button {
+    height: 36px;
+    line-height: 36px;
+  }
+}

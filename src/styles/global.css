@@ -1,0 +1,100 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: var(--body-line);
+  letter-spacing: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+  letter-spacing: 0;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+/* Text styles */
+.text-h1 {
+  font: 700 var(--h1-size) / var(--h1-line) var(--font-heading);
+}
+.text-h2 {
+  font: 600 var(--h2-size) / var(--h2-line) var(--font-heading);
+}
+.text-h3 {
+  font: 600 var(--h3-size) / var(--h3-line) var(--font-heading);
+}
+.text-body {
+  font: 400 var(--body-size) / var(--body-line) var(--font-body);
+}
+.text-caption {
+  font: 400 var(--caption-size) / var(--caption-line) var(--font-body);
+}
+.text-button {
+  font: 500 var(--button-size) / var(--button-line) var(--font-body);
+}
+
+/* Page container: 1310px content centered in the 1440px frame */
+.container {
+  width: min(var(--content-width), 100% - 130px);
+  margin-inline: auto;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    width: min(var(--content-width), 100% - 64px);
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 100%;
+    padding-inline: 16px;
+  }
+}
+
+.section-title {
+  margin-bottom: 22px;
+}

@@ -1,0 +1,144 @@
+.header {
+  position: relative;
+  height: 89px; /* 88px bar + 1px divider */
+}
+
+/* 1px divider inset by 1px on both sides, as in the Figma frame */
+.header::after {
+  content: '';
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  bottom: 0;
+  height: 1px;
+  background: var(--color-surface);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.header__burger {
+  position: relative;
+  flex: none;
+  align-self: flex-start;
+  width: 52px;
+  height: 44px;
+  margin-top: 23px;
+  margin-left: -8px; /* hit area starts 8px left of the icon */
+  margin-right: 16px;
+}
+
+.header__burger-lines,
+.header__burger-lines::before,
+.header__burger-lines::after {
+  position: absolute;
+  left: 8px;
+  width: 36px;
+  height: 2px;
+  background: var(--color-text);
+}
+
+.header__burger-lines {
+  top: 12.5px;
+}
+.header__burger-lines::before,
+.header__burger-lines::after {
+  content: '';
+  left: 0;
+}
+.header__burger-lines::before {
+  top: 8px;
+}
+.header__burger-lines::after {
+  top: 16px;
+}
+
+.header__logo {
+  flex: none;
+  width: 107px;
+  height: 56px;
+  padding: 14.5px 0 0 10px;
+  background: var(--color-surface);
+  border-radius: var(--radius-s);
+  color: var(--color-text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header__search {
+  flex: none;
+  width: 360px;
+  height: 36px;
+  margin-left: 24px;
+  padding: 0 17px;
+  background: var(--color-surface);
+  border: none;
+  border-radius: 18px;
+  font-size: var(--caption-size);
+  line-height: var(--caption-line);
+  outline: none;
+}
+
+.header__search::placeholder {
+  color: #f5f5f7;
+}
+
+.header__nav {
+  display: flex;
+  margin-left: auto;
+}
+
+.header__link {
+  width: 84px;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.header__avatar {
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+@media (max-width: 1360px) {
+  .header__search {
+    width: 260px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header__avatar {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.header__search-icon {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .header__search,
+  .header__nav {
+    display: none;
+  }
+
+  .header__search-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 28px;
+    height: 28px;
+    margin-left: auto;
+  }
+
+  .header__avatar {
+    width: 40px;
+    height: 40px;
+    margin-left: 16px;
+  }
+}

@@ -1,0 +1,40 @@
+.recent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 25px;
+}
+
+@media (max-width: 1024px) {
+  .recent-grid {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 25px;
+    scrollbar-width: none;
+    padding-bottom: 8px;
+  }
+
+  .recent-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .recent-grid .game-card {
+    flex: none;
+    width: min(360px, 80vw);
+    --inset: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .recent-grid {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+  }
+
+  .recent-grid .game-card {
+    width: min(300px, 80vw);
+    scroll-snap-align: start;
+    --inset: 16px;
+  }
+}

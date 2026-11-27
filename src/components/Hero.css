@@ -1,0 +1,135 @@
+.hero {
+  position: relative;
+  height: 300px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.hero__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Left-to-right dark gradient that keeps the text readable (see Lab 6) */
+.hero__shade {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+    90deg,
+    rgba(16, 16, 20, 0.96) 0%,
+    rgba(16, 16, 20, 0.9) 50%,
+    rgba(16, 16, 20, 0.45) 75%,
+    rgba(16, 16, 20, 0.1) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  padding: 35px 0 0 40px;
+}
+
+.hero__eyebrow {
+  height: 16px;
+}
+
+.hero__title {
+  margin-top: 6px;
+}
+
+.hero__meta {
+  margin-top: 8px;
+  max-width: 600px;
+}
+
+.hero__actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 34px;
+}
+
+.hero__play,
+.hero__details {
+  height: 48px;
+  border-radius: var(--radius-m);
+}
+
+.hero__play {
+  width: min(160px, 45%);
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.hero__details {
+  width: min(120px, 35%);
+  border: 1.5px solid var(--color-border-strong);
+  color: var(--color-text);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.hero__details:hover {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.hero__progress {
+  width: min(380px, 100%);
+  margin-top: 20px;
+}
+
+.hero__progress-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+/* Shared progress bar */
+.progress {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--color-background);
+  overflow: hidden;
+}
+
+.progress--hero {
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(245, 245, 247, 0.2);
+}
+
+.progress--hero .progress__fill {
+  border-radius: 3px;
+}
+
+.progress__fill {
+  height: 100%;
+  background: var(--color-primary);
+  border-radius: 2px;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    height: 280px;
+  }
+
+  .hero__meta {
+    width: 100%;
+    max-width: 624px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    height: 304px;
+  }
+
+  .hero__meta {
+    max-width: 310px;
+  }
+
+  .hero__progress {
+    width: 310px;
+  }
+}
