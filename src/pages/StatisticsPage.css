@@ -1,0 +1,459 @@
+.stats-main {
+  padding-bottom: 120px;
+}
+
+.stats-title {
+  margin-bottom: 23px;
+}
+
+.stats-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.stats-tab {
+  height: 40px;
+  padding: 0 20px;
+  background: var(--color-surface);
+  border: none;
+  border-radius: 20px;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.stats-tab:hover:not(.stats-tab--active) {
+  background: rgba(245, 245, 247, 0.1);
+}
+
+.stats-tab--active {
+  background: var(--color-primary);
+}
+
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.stats-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  height: 120px;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-card__label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.stats-card__value {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.stats-card__change {
+  color: #3dd68c;
+}
+
+.stats-row2 {
+  display: flex;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.stats-playtime-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  height: 340px;
+  width: 800px;
+  flex: none;
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-playtime-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: none;
+}
+
+.stats-playtime-sub {
+  display: block;
+}
+
+.stats-chart {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.stats-chart__scroll {
+  flex: 1;
+  overflow-x: auto;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.stats-chart__scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.stats-chart__bars {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  min-width: 480px;
+  min-height: 0;
+}
+
+.stats-chart__col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stats-chart__value {
+  margin-bottom: 6px;
+}
+
+.stats-chart__bar {
+  width: 56px;
+  background: #2563eb;
+  opacity: 0.45;
+  border-radius: 8px;
+}
+
+.stats-chart__baseline {
+  height: 1px;
+  background: #101014;
+  flex: none;
+}
+
+.stats-chart__days {
+  display: flex;
+  margin-top: 10px;
+  flex: none;
+  min-width: 480px;
+}
+
+.stats-chart__day {
+  flex: 1;
+  text-align: center;
+}
+
+.stats-genre-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  height: 340px;
+  flex: 1;
+  padding: 20px;
+  padding-bottom: 86px;
+  box-sizing: border-box;
+}
+
+.stats-genre__sub {
+  display: block;
+  margin-top: 14px;
+}
+
+.stats-genre__top {
+  margin-top: 18px;
+}
+
+.stats-genre__total {
+  display: block;
+  margin-top: 14px;
+}
+
+.stats-genre__track {
+  height: 8px;
+  background: #101014;
+  border-radius: 4px;
+  margin-top: 22px;
+}
+
+.stats-genre__fill {
+  height: 8px;
+  background: var(--color-primary);
+  border-radius: 4px;
+  width: 39.9%;
+}
+
+.stats-genre__pills {
+  display: flex;
+  gap: 8px;
+  margin-top: 30px;
+}
+
+.stats-genre__pill {
+  height: 32px;
+  padding: 0 12px;
+  background: #101014;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.stats-row3 {
+  display: flex;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.stats-played-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  height: 330px;
+  width: 800px;
+  flex: none;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.stats-played-card__title {
+  margin-bottom: 20px;
+}
+
+.stats-played-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stats-played-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 40px;
+}
+
+.stats-played-row__thumb {
+  width: 56px;
+  height: 40px;
+  flex: none;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.stats-played-row__name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stats-played-row__track {
+  flex: none;
+  width: 320px;
+  height: 6px;
+  background: #101014;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.stats-played-row__hours {
+  flex: none;
+  min-width: 32px;
+  text-align: right;
+  margin-left: 58px;
+}
+
+.stats-played-row__fill {
+  height: 6px;
+  background: var(--color-primary);
+  border-radius: 3px;
+}
+
+.stats-achiev-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  height: 330px;
+  flex: 1;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.stats-achiev-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.stats-achiev-unlocked {
+}
+
+.stats-achiev-track {
+  height: 6px;
+  background: #101014;
+  border-radius: 3px;
+  margin-top: 14px;
+}
+
+.stats-achiev-fill {
+  height: 6px;
+  background: var(--color-primary);
+  border-radius: 3px;
+  width: 57.6%;
+}
+
+.stats-achiev-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+  margin-top: 18px;
+}
+
+.stats-achiev-badge {
+  background: #101014;
+  border-radius: 10px;
+  height: 84px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stats-achiev-badge__icon {
+  width: 36px;
+  height: 36px;
+  flex: none;
+}
+
+.stats-achiev-badge__info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.stats-sessions {
+  margin-top: 56px;
+}
+
+.stats-sessions__title {
+  margin-bottom: 22px;
+}
+
+.stats-sessions__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stats-session-row {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  height: 72px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stats-session-row__thumb {
+  width: 56px;
+  height: 40px;
+  flex: none;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.stats-session-row__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.stats-session-row__duration {
+  flex: none;
+  text-align: right;
+}
+
+@media (max-width: 1400px) {
+  .stats-row2,
+  .stats-row3 {
+    flex-direction: column;
+  }
+
+  .stats-playtime-card,
+  .stats-played-card {
+    width: 100%;
+  }
+
+  .stats-genre-card {
+    height: auto;
+    min-height: 280px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .stats-achiev-card {
+    height: auto;
+    width: 100%;
+  }
+
+  .stats-played-row__track {
+    flex: 1;
+    width: auto;
+  }
+}
+
+@media (max-width: 1024px) {
+  .stats-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stats-played-card {
+    height: auto;
+  }
+
+  .stats-played-row {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 8px 16px;
+  }
+
+  .stats-played-row__track {
+    flex-basis: 100%;
+    width: 100%;
+    margin-left: 0;
+    order: 4;
+  }
+
+  .stats-played-row__hours {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 1024px) {
+  .stats-main {
+    padding-bottom: 56px;
+  }
+}

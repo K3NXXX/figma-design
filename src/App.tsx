@@ -1,12 +1,16 @@
 import { useState } from 'react';
+import { Routes, Route } from 'react-router-dom';
 import { Header } from './components/Header';
 import { Sidebar } from './components/Sidebar';
-import { Hero } from './components/Hero';
-import { RecentlyPlayed } from './components/RecentlyPlayed';
-import { Recommended } from './components/Recommended';
-import { NewsEvents } from './components/NewsEvents';
 import { Footer } from './components/Footer';
-import './components/Page.css';
+import { DashboardPage } from './pages/DashboardPage';
+import { LibraryPage } from './pages/LibraryPage';
+import { BacklogPage } from './pages/BacklogPage';
+import { StorePage } from './pages/StorePage';
+import { StatisticsPage } from './pages/StatisticsPage';
+import { AIHintsPage } from './pages/AIHintsPage';
+import { UserProfilePage } from './pages/UserProfilePage';
+import { GamePage } from './pages/GamePage';
 
 export function App() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -15,15 +19,16 @@ export function App() {
     <>
       <Sidebar open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
       <Header onOpenSidebar={() => setSidebarOpen(true)} />
-      <main className="page-main">
-        <div className="container">
-          <h1 className="text-h1 page-title">Dashboard</h1>
-          <Hero />
-          <RecentlyPlayed />
-          <Recommended />
-          <NewsEvents />
-        </div>
-      </main>
+      <Routes>
+        <Route path="/" element={<DashboardPage />} />
+        <Route path="/library" element={<LibraryPage />} />
+        <Route path="/backlog" element={<BacklogPage />} />
+        <Route path="/store" element={<StorePage />} />
+        <Route path="/statistics" element={<StatisticsPage />} />
+        <Route path="/hints" element={<AIHintsPage />} />
+        <Route path="/profile" element={<UserProfilePage />} />
+        <Route path="/game" element={<GamePage />} />
+      </Routes>
       <Footer />
     </>
   );

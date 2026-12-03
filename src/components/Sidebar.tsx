@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { NavLink } from 'react-router-dom';
 import './Sidebar.css';
 
 const NAV_LINKS = [
@@ -24,8 +25,6 @@ export function Sidebar({ open, onClose }: SidebarProps) {
     return () => document.removeEventListener('keydown', onKey);
   }, [open, onClose]);
 
-  const current = '/';
-
   return (
     <>
       <div className={`sidebar-backdrop${open ? ' sidebar-backdrop--visible' : ''}`} onClick={onClose} aria-hidden="true" />
@@ -38,13 +37,16 @@ export function Sidebar({ open, onClose }: SidebarProps) {
         <ul className="sidebar__list">
           {NAV_LINKS.map(({ label, href }) => (
             <li key={href}>
-              <a
-                className={`sidebar__link text-button${href === current ? ' sidebar__link--active' : ''}`}
-                href={href}
+              <NavLink
+                className={({ isActive }) =>
+                  `sidebar__link text-button${isActive ? ' sidebar__link--active' : ''}`
+                }
+                to={href}
+                end={href === '/'}
                 onClick={onClose}
               >
                 {label}
-              </a>
+              </NavLink>
             </li>
           ))}
         </ul>

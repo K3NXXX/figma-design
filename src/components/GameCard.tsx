@@ -4,7 +4,6 @@ import './GameCard.css';
 
 interface GameCardProps {
   game: RecentGame;
-  /** Left inset of the card content, taken from the Figma layout. */
   inset: number;
 }
 

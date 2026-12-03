@@ -1,6 +1,6 @@
 .footer {
   position: relative;
-  padding: 26px 0 22px; /* 1px divider + 25px top padding */
+  padding: 26px 0 22px;
 }
 
 .footer::before {

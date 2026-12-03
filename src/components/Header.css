@@ -1,9 +1,8 @@
 .header {
   position: relative;
-  height: 89px; /* 88px bar + 1px divider */
+  height: 89px;
 }
 
-/* 1px divider inset by 1px on both sides, as in the Figma frame */
 .header::after {
   content: '';
   position: absolute;
@@ -27,7 +26,7 @@
   width: 52px;
   height: 44px;
   margin-top: 23px;
-  margin-left: -8px; /* hit area starts 8px left of the icon */
+  margin-left: -8px;
   margin-right: 16px;
 }
 
@@ -120,7 +119,7 @@
   display: none;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
   .header__search,
   .header__nav {
     display: none;

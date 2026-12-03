@@ -56,7 +56,6 @@ img {
   display: block;
 }
 
-/* Text styles */
 .text-h1 {
   font: 700 var(--h1-size) / var(--h1-line) var(--font-heading);
 }
@@ -76,7 +75,6 @@ img {
   font: 500 var(--button-size) / var(--button-line) var(--font-body);
 }
 
-/* Page container: 1310px content centered in the 1440px frame */
 .container {
   width: min(var(--content-width), 100% - 130px);
   margin-inline: auto;

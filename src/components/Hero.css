@@ -13,7 +13,6 @@
   object-fit: cover;
 }
 
-/* Left-to-right dark gradient that keeps the text readable (see Lab 6) */
 .hero__shade {
   position: absolute;
   inset: 0;
@@ -28,7 +27,7 @@
 
 .hero__content {
   position: relative;
-  padding: 35px 0 0 40px;
+  padding: 35px 0 0 24px;
 }
 
 .hero__eyebrow {
@@ -85,7 +84,6 @@
   margin-bottom: 8px;
 }
 
-/* Shared progress bar */
 .progress {
   height: 4px;
   border-radius: 2px;

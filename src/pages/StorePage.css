@@ -1,0 +1,429 @@
+.store-main {
+  padding-bottom: 120px;
+}
+
+@media (max-width: 1024px) {
+  .store-main {
+    padding-bottom: 0;
+  }
+}
+
+.store-title {
+  margin-bottom: 24px;
+}
+
+.store-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-bottom: 32px;
+}
+
+.store-tabs-main {
+  display: flex;
+  gap: 12px;
+  flex: none;
+}
+
+.store-tab {
+  height: 40px;
+  padding: 0 20px;
+  background: var(--color-surface);
+  border: none;
+  border-radius: 20px;
+  color: var(--color-text);
+  transition: background 0.15s;
+  white-space: nowrap;
+  cursor: pointer;
+  flex: none;
+}
+
+.store-tab:hover:not(.store-tab--active) {
+  background: rgba(245, 245, 247, 0.1);
+}
+
+.store-tab--active {
+  background: var(--color-primary);
+}
+
+.store-filter--genre {
+  margin-left: auto;
+}
+
+.store-filter {
+  height: 44px;
+  width: 170px;
+  padding: 0 36px 0 16px;
+  background: var(--color-surface);
+  border: none;
+  border-radius: var(--radius-m);
+  color: var(--color-text);
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='12' viewBox='0 0 12 12' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 4L6 8L10 4' stroke='%23F5F5F7' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  cursor: pointer;
+  outline: none;
+  flex: none;
+}
+
+@media (max-width: 920px) {
+  .store-filter--price {
+    flex-basis: 100%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 768px) {
+  .store-tabs-main {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .store-tab {
+    flex: 1 1 0;
+  }
+
+  .store-filter--genre {
+    flex: 1 1 0;
+    width: auto;
+    margin-left: 0;
+  }
+}
+
+.store-hero {
+  position: relative;
+  height: 340px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  margin-bottom: 44px;
+}
+
+.store-hero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.store-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(16, 16, 20, 0.92) 0%,
+    rgba(16, 16, 20, 0.45) 55%,
+    rgba(16, 16, 20, 0) 100%
+  );
+}
+
+.store-hero__content {
+  position: relative;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.store-hero__eyebrow {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.store-hero__game-title {
+  margin-bottom: 8px;
+}
+
+.store-hero__meta {
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  margin-bottom: 24px;
+  opacity: 0.85;
+}
+
+.store-hero__price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 66px;
+}
+
+.store-hero__price {
+  line-height: 24px;
+}
+
+.store-discount {
+  display: inline-block;
+  padding: 2px 6px;
+  background: var(--color-background);
+  border-radius: 6px;
+  color: #3dd68c;
+}
+
+.store-hero__btns {
+  display: flex;
+  gap: 12px;
+}
+
+.store-hero__buy {
+  height: 48px;
+  width: 140px;
+  background: var(--color-primary);
+  border-radius: var(--radius-m);
+  color: var(--color-text);
+  transition: opacity 0.15s;
+}
+
+.store-hero__buy:hover {
+  opacity: 0.85;
+}
+
+.store-hero__wishlist {
+  height: 48px;
+  width: 170px;
+  background: transparent;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-m);
+  color: var(--color-text);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.store-hero__wishlist:hover {
+  background: rgba(245, 245, 247, 0.08);
+  border-color: rgba(245, 245, 247, 0.4);
+}
+
+.store-section {
+  margin-bottom: 56px;
+}
+
+.store-section__label {
+  margin-bottom: 22px;
+}
+
+.store-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.store-colls-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.store-card__img-wrap {
+  width: calc(100% - 28px);
+  aspect-ratio: 283 / 160;
+  overflow: hidden;
+  margin: 14px 14px 0;
+  border-radius: var(--radius-m);
+  flex: none;
+}
+
+.store-card__img-wrap--new {
+  aspect-ratio: 283 / 140;
+}
+
+.store-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-m);
+  display: block;
+}
+
+.store-card__body {
+  padding: 12px 14px 36px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .store-card__body {
+    padding-bottom: 16px;
+  }
+}
+
+.store-card__type {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.store-card__title {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.store-offer-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  overflow: hidden;
+}
+
+.store-offer-card .store-card__title {
+  margin-bottom: 14px;
+}
+
+.store-card__price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.store-card__old-price {
+  text-decoration: line-through;
+}
+
+.store-card__new-price {
+  color: var(--color-text);
+}
+
+.store-coll-card {
+  position: relative;
+  height: 170px;
+  border-radius: var(--radius-l);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.store-coll-card__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.store-coll-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(16, 16, 20, 0.9) 0%,
+    rgba(16, 16, 20, 0) 100%
+  );
+}
+
+.store-coll-card__content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.store-coll-card__count {
+}
+
+.store-new-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-l);
+  overflow: hidden;
+}
+
+.store-new-card .store-card__title {
+  margin-bottom: 4px;
+}
+
+.store-new-card .store-card__type {
+  margin-bottom: 4px;
+}
+
+@media (max-width: 1024px) {
+  .store-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .store-colls-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .store-hero {
+    height: auto;
+    min-height: 260px;
+  }
+
+  .store-hero__bg {
+    object-position: center center;
+  }
+
+  .store-hero__game-title {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .store-hero__overlay {
+    background: linear-gradient(
+      to top,
+      rgba(16, 16, 20, 0.9) 0%,
+      rgba(16, 16, 20, 0.5) 50%,
+      rgba(16, 16, 20, 0.1) 100%
+    );
+  }
+
+  
+
+  .store-hero__eyebrow {
+    margin-bottom: 4px;
+  }
+
+  .store-hero__game-title {
+    margin-bottom: 4px;
+  }
+
+  .store-hero__meta {
+    margin-bottom: 8px;
+  }
+
+  .store-hero__price-row {
+    margin-bottom: 12px;
+  }
+
+  .store-hero__btns {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .store-hero__buy,
+  .store-hero__wishlist {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 725px) {
+  .store-tabs-main {
+    flex-basis: 100%;
+  }
+
+  .store-filter--genre {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .store-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .store-colls-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
